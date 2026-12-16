@@ -1,3 +1,9 @@
+<div align="center">
+  <img src=".github/ai-slop-banner.svg" alt="THIS IS AI SLOP — Built largely or entirely by AI" width="780">
+</div>
+
+---
+
 <p align="center"><img src="desktop/assets/repotower.svg" width="64" alt="RepoTower"></p>
 
 # RepoTower
